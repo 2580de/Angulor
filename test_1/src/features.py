@@ -5,9 +5,9 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 def clean_text(text):
     text = str(text or "").lower()
-    text = re.sub(r"\\[[^\\]]*(inaudible|cut|unclear)[^\\]]*\\]", " ", text)
-    text = re.sub(r"https?://\\S+", " ", text)
-    text = re.sub(r"\\s+", " ", text)
+    text = re.sub(r"\[[^\]]*(inaudible|cut|unclear)[^\]]*\]", " ", text)
+    text = re.sub(r"https?://\S+", " ", text)
+    text = re.sub(r"\s+", " ", text)
     return text.strip()
 
 
