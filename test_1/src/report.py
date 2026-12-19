@@ -34,4 +34,4 @@ def write_report(accounts, pairs, tag_pairs, out_dir="outputs"):
         "- Contradictions require manual claim-level review and context.",
         "- Do not estimate coincidence probabilities without a defensible baseline and sampling design."
     ])
-    (out / "dataset_quality_report.md").write_text("\\n".join(lines), encoding="utf-8")
+    (out / "dataset_quality_report.md").write_text("\n".join(lines), encoding="utf-8")
