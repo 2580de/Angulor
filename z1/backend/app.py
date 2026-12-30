@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = Path(os.getenv("Z1_DB_PATH", str(ROOT / "data" / "z1.sqlite3")))
 STATIC_DIR = ROOT / "frontend"
 SIMILARITY_THRESHOLD = float(os.getenv("Z1_SIMILARITY_THRESHOLD", "0.72"))
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 app = FastAPI(title="Z1 Chatbot API", version="0.1.0")
 app.add_middleware(
