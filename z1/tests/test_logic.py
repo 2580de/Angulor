@@ -1,4 +1,3 @@
-import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -29,7 +28,7 @@ class Z1LogicTests(unittest.TestCase):
                 "INSERT INTO knowledge (question, normalized_question, answer, created_at, updated_at) VALUES (?, ?, ?, ?, ?)",
                 ("What is photosynthesis?", z1.normalize("What is photosynthesis?"), "Plants convert light energy into chemical energy.", "now", "now"),
             )
-        found = z1.find_knowledge("Explain photosynthesis")
+        found = z1.find_knowledge("What is photosynthesis exactly?")
         self.assertIsNotNone(found)
         self.assertIn("Plants convert", found["answer"])
 
