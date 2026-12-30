@@ -28,7 +28,7 @@ uvicorn backend.app:app --reload --host 0.0.0.0 --port 8000
 Open http://127.0.0.1:8000 in a browser.
 
 ## Optional Gemini setup
-Set GEMINI_API_KEY in the server environment. Never put the key in frontend JavaScript or commit a real key.
+Set GEMINI_API_KEY in the server environment. The default model is `gemini-3.5-flash-lite`; confirm current model availability and free-tier quota in Google AI Studio before relying on it. Never put the key in frontend JavaScript or commit a real key.
 
 Linux/macOS/Termux:
 ```bash
